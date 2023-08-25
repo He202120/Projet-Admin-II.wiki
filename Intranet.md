@@ -30,7 +30,7 @@ Pour ce faire il faut ajouter un utilisateur à l'aide de la commande `adduser` 
 
 **Et Pour les mises à jour ?**
 
-En ce qui concerne les mises à jour tel que par exemple les images utilisées dans le Dockerfile, elles seront automatiquement mises à jour grâce à la commande `FROM ...:latest` écrite dans le Dockerfile et pour les différents utilitaires installé sur le conteneur direct on va bien évidemment utiliser la commande `RUN apt -y update`
+En ce qui concerne les mises à jour tel que par exemple les images utilisées dans le Dockerfile, elles seront automatiquement mises à jour grâce à la commande `FROM ...:latest` écrite dans le Dockerfile et pour les différents utilitaires (telnet,mutt,ping,etc) installé sur le conteneur direct on va bien évidemment utiliser la commande `RUN apt -y update`
 
 
 ### Zone resolver
