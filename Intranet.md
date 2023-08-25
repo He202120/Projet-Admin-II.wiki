@@ -41,6 +41,10 @@ C'est tout simplement le résolveur de l'entreprise contenant un fichier named.c
 
 Il fonction en apache2 ainsi qu'avec un peu de php pour communiquer avec la base de données. La racine du site web se trouve dans le fichier html.
 
+### Troobleshooting comment ça se passe ?
+
+Il sera possible de consulter les logs des différents outils utilisés, comment par exemple pour l'utilisation de docker en particulier les containers avec l'aide de la commande `docker logs [identifiant du conteneur]` ou encore pour Apache avec la commande `tail -n (nombre de ligne) /var/log/apache2/access.log`
+
 
  
 
