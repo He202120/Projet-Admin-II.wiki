@@ -28,6 +28,10 @@ Dans le cas du mail par exemple il est important d'avoir une facilité à pouvoi
 
 Pour ce faire il faut ajouter un utilisateur à l'aide de la commande `adduser` et il faut bien évidemment y mettre un mot de passe avec `passwd`
 
+**Et Pour les mises à jour ?**
+
+En ce qui concerne les mises à jour tel que par exemple les images utilisées dans le Dockerfile, elles seront automatiquement mises à jour grâce à la commande `FROM ...:latest` écrite dans le Dockerfile et pour les différents utilitaires installé sur le conteneur direct on va bien évidemment utiliser la commande `RUN apt -y update`
+
 
 ### Zone resolver
 
